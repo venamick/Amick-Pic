@@ -1,0 +1,2 @@
+bcee2c7bcad1f15845378eeca83fe0f34e3042ea30a25d2a4fab500b38c48751  AmickPic-0.1.0-win64-portable.zip
+ac53872cce21268e5955882455f02cc0737a95de17fd2a40023a046e12cf2b40  AmickPic-0.1.0-win64-setup.exe

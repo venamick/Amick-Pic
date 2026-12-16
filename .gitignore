@@ -1,0 +1,31 @@
+# 忽略日志文件
+*.log
+# 忽略系统临时文件
+Thumbs.db
+.DS_Store
+# 忽略编译输出
+build/
+dist/
+# 忽略依赖目录
+node_modules/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Product builds
+build-product-*/
+dist/
+
+# M0 generated validation artifacts
+m0/build-*/
+m0/work/
+m0/corpus/
+m0/vcpkg-master/
+m0/vcpkg_installed/
+m0/qt6/
+m0/.vcpkg-downloads/
+m0/.localappdata/
+m0/.tools/
+m0/.temp/
+m0/.cltest/

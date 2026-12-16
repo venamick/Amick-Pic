@@ -1,0 +1,17 @@
+Amick Pic
+Copyright (c) 2026 Amick Pic contributors
+
+This project is licensed under the GNU General Public License, version 3
+(GPL-3.0-only). See the LICENSE file for the full license text.
+
+Contributions require acceptance of the Amick Pic CLA (CLA.md or
+CLA-CORPORATE.md). The CLA does not change the license of already-released
+open-source versions; it permits the Project to use contributions in new
+versions offered under additional terms.
+
+Third-party dependencies are licensed separately. They are selected at build
+time; see m0/vcpkg.json, the generated SBOM, and the notice files of the
+respective dependencies. Qt is used under LGPLv3 dynamic linking (or another
+compatible commercial license); see Qt's notices and source-offer requirements.
+
+The Project provides no warranty, to the extent permitted by applicable law.
